@@ -6,26 +6,26 @@
  
    Digraph
    --------
-   Digraphs Theory, Algorithms and Applications Bang-Jensen, Jørgen, Gutin, (Springer) 700pp (Exercises)
+   **Digraphs Theory, Algorithms and Applications** Bang-Jensen, Jørgen, Gutin, (Springer) 700pp (Exercises)
    
    Matching
    ---------
-   Matching Theory Laszlo Lovasz, Michael D. Plummer (AMS Chelsea publications) 480pp
+   **Matching Theory** Laszlo Lovasz, Michael D. Plummer (AMS Chelsea publications) 480pp
    
    Connectivity
    ------------
-   Algorithmic Aspects of Graph Connectivity by Hiroshi Nagamochi, Toshihide Ibaraki
+   **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki
  
    Coloring
    ----------
-   - A Guide to Graph Colouring Algorithms and Applications (Lewis) Springer 240pp (No Ex)
-   - Graph Colorings (Marek Kubale) AMS 352pp 
-   - Chromatic Graph Theory (Chartrand) 504pp
-   - Topics in Chromatic Graph Theory by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp
+   - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex)
+   - **Graph Colorings** (Marek Kubale) AMS 352pp 
+   - **Chromatic Graph Theory** (Chartrand) 504pp
+   - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp
    
    Planarity
    -----------
-   - Planar Graphs: Theory and Algorithms by T. Nishizeki  (Author), N. Chiba (Author) Dover 
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) Dover 
    
    Network Flows
    -------------

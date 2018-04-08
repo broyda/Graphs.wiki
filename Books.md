@@ -38,7 +38,7 @@
    Algorithms
    -----------
    - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)
-   - **Golumbic, Algorithmic Graph Theory and Perfect Graphs**  260pp (Exercises)
+   - **Algorithmic Graph Theory and Perfect Graphs** Golumbic 260pp (Exercises)
    - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
    - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
    - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp

@@ -25,7 +25,7 @@
    
    Planarity
    -----------
-   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) Dover 
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 
    
    Network Flows
    -------------

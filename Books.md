@@ -29,20 +29,20 @@
    
    Network Flows
    -------------
-   - Network Flows: Theory, Algorithms, and Applications (Ahuja) 850pp
+   - **Network Flows: Theory, Algorithms, and Applications** (Ahuja) 850pp
    
    Perfect Graphs
    --------------
-   - Ramirez-Alfonsin & Reed, Perfect Graphs
+   - **Perfect Graphs** Ramirez-Alfonsin & Reed
  
    Algorithms
    -----------
-   - Algorithms on Trees and Graphs | Gabriel Valiente | Springer 395pp (No exercises)
-   - Golumbic, Algorithmic Graph Theory and Perfect Graphs  260pp (Exercises)
-   - Graphs, Networks and Algorithms by Dieter Jungnickel 550pp (Excercies)
-   - Graphs, Algorithms, and Optimization by William Kocay  (Author), Donald L. Kreher (Author) 550pp
-   - A Java Library of Graph Algorithms and Optimization Hang T. Lau 386pp
+   - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)
+   - **Golumbic, Algorithmic Graph Theory and Perfect Graphs**  260pp (Exercises)
+   - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
+   - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
+   - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp
   
    Miscellaneous
    -------------
-   - Buckley & Harary, Distance in Graphs
+   - **Distance in Graphs** Buckley & Harary

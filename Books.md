@@ -1,7 +1,4 @@
-1. Introductory
-----------------
-
-2. Specialized
+Specialization
 ------------------
  
    Digraph

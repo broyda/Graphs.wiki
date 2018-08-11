@@ -11,7 +11,7 @@ Specialization
    
    Connectivity
    ------------
-   **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki
+   **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki 357pp
  
    Coloring
    ----------
@@ -22,7 +22,7 @@ Specialization
    
    Planarity
    -----------
-   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp
    
    Network Flows
    -------------
@@ -42,7 +42,7 @@ Specialization
   
    Miscellaneous
    -------------
-   - **Distance in Graphs** Buckley & Harary
+   - **Distance in Graphs** Buckley & Harary 330pp
 
 
 Seminars  

@@ -33,7 +33,7 @@
    
    Perfect Graphs
    --------------
-   - **Perfect Graphs** Ramirez-Alfonsin & Reed
+   - **Perfect Graphs** Ramirez-Alfonsin & Reed 329pp (No exercises)
  
    Algorithms
    -----------
@@ -46,3 +46,8 @@
    Miscellaneous
    -------------
    - **Distance in Graphs** Buckley & Harary
+
+
+Seminars  
+--------------
+- [Moscow Workshop on Combinatorics and Number Theory](https://www.youtube.com/channel/UC4D-2X2q-Av250E_uLLIJ6g/videos?shelf_id=0&sort=dd&view=0)

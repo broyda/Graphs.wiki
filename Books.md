@@ -15,9 +15,8 @@ Specialization
  
    Coloring
    ----------
-   - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex)
-   - **Graph Colorings** (Marek Kubale) AMS 352pp 
-   - **Chromatic Graph Theory** (Chartrand) 504pp
+   - **Chromatic Graph Theory** (Chartrand) 430pp
+   - **Graph Colorings** (Marek Kubale) AMS 190pp (No exercises)
    - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp
    
    Planarity
@@ -38,6 +37,7 @@ Specialization
    - **Algorithmic Graph Theory and Perfect Graphs** Golumbic 260pp (Exercises)
    - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
    - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
+   - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex)
    - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp
   
    Miscellaneous

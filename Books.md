@@ -37,10 +37,7 @@ Specialization
  
    Algorithms
    -----------
-   - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)
-   - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
-   - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
    - **Algorithmic Graph Theory and Perfect Graphs** Golumbic 260pp (Exercises)
    - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex)
    - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp
-  
+

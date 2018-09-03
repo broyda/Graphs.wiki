@@ -16,20 +16,20 @@ Specialization
    Coloring
    ----------
    - **Chromatic Graph Theory** (Chartrand) 430pp
-   - **Graph Colorings** (Marek Kubale) AMS 190pp (No exercises)
+   - **Graph Colorings** (Marek Kubale) AMS 190pp (No exercises)***
    - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp
    
    Planarity
    -----------
-   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp***
    
    Network Flows
    -------------
-   - **Network Flows: Theory, Algorithms, and Applications** (Ahuja) 850pp
+   - **Network Flows: Theory, Algorithms, and Applications** (Ahuja) 850pp***
    
    Perfect Graphs
    --------------
-   - **Perfect Graphs** Ramirez-Alfonsin & Reed 329pp (No exercises)
+   - **Perfect Graphs** Ramirez-Alfonsin & Reed 329pp (No exercises)***
 
    Miscellaneous
    -------------
@@ -39,5 +39,5 @@ Specialization
    -----------
    - **Algorithmic Graph Theory and Perfect Graphs** Golumbic 260pp (Exercises)
    - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex)
-   - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp
+   - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp***
 

@@ -3,15 +3,15 @@ Specialization
  
    Digraph
    --------
-   **Digraphs Theory, Algorithms and Applications** Bang-Jensen, Jørgen, Gutin, (Springer) 700pp (Exercises)
+   - **Digraphs Theory, Algorithms and Applications** Bang-Jensen, Jørgen, Gutin, (Springer) 700pp (Exercises)
    
    Matching
    ---------
-   **Matching Theory** Laszlo Lovasz, Michael D. Plummer (AMS Chelsea publications) 480pp
+   - **Matching Theory** Laszlo Lovasz, Michael D. Plummer (AMS Chelsea publications) 480pp
    
    Connectivity
    ------------
-   **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki 357pp
+   - **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki 357pp
  
    Coloring
    ----------

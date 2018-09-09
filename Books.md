@@ -34,7 +34,7 @@ Specialization
    Miscellaneous
    -------------
    - **Distance in Graphs** Buckley & Harary 330pp [$65]
-   - **Bipartite Graphs and their Applications 230pp [$35]
+   - **Bipartite Graphs** and their Applications 230pp [$35]
  
    Algorithms
    -----------

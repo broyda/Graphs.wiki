@@ -11,17 +11,17 @@ Specialization
    
    Connectivity
    ------------
-   - **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki 357pp [$100]
+   - **Algorithmic Aspects of Graph Connectivity** by Hiroshi Nagamochi, Toshihide Ibaraki 357pp [$100] (No exercises)
  
    Coloring
    ----------
    - **Chromatic Graph Theory** (Chartrand) 430pp [$90]
-   - **Graph Colorings** (Marek Kubale) AMS 190pp (No exercises)***
-   - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp [$70]
+   - **Graph Colorings** (Marek Kubale) AMS 190pp*** (No exercises)
+   - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp [$70] (No exercises)
    
    Planarity
    -----------
-   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp***
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp*** (No exercises)
    
    Network Flows
    -------------
@@ -39,6 +39,6 @@ Specialization
    Algorithms
    -----------
    - **Algorithmic Graph Theory and Perfect Graphs** Golumbic 260pp (Exercises) [$50]
-   - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Ex) [$65]
-   - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp***
+   - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp (No Exercises) [$65]
+   - **A Java Library of Graph Algorithms and Optimization** Hang T. Lau 386pp*** (No Exercises)
 

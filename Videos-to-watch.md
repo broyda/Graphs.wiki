@@ -5,3 +5,6 @@ Seminars
 Fermat's Theorems  - Professor Raymond Flood  
 https://vimeo.com/111245018  
 
+Algorithms  
+https://www.youtube.com/user/purpongie/videos  
+

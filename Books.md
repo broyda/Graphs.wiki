@@ -40,6 +40,9 @@ Specialization
  
    Algorithms
    -----------
- 
+   - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)  
+   - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
+   - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
+
 
    

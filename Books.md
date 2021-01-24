@@ -1,7 +1,4 @@
-Specialization
-------------------
- 
-   Digraph
+   Digraphs
    --------
    - **Digraphs Theory, Algorithms and Applications** Bang-Jensen, Jørgen, Gutin, (Springer) 700pp  [$50] (Exercises)
    

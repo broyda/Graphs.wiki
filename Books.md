@@ -32,7 +32,7 @@
 
    Miscellaneous
    -------------
-   - **Distance in Graphs** Buckley & Harary 330pp [$49]
+   - **Distance in Graphs** Buckley & Harary 280pp [$49]
    - **Bipartite Graphs** and their Applications 230pp [$20]
  
    Algorithms

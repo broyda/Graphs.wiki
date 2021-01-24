@@ -19,14 +19,14 @@ Specialization
    - **Graph Colorings** (Marek Kubale) AMS 190pp*** (No exercises)
    - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp [$70] (No exercises)
    - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp [$65] (No Exercises) 
-
-   Planarity
-   -----------
-   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp*** (No exercises)
-   
+  
    Network Flows
    -------------
    - **Network Flows: Theory, Algorithms, and Applications** (Ahuja) 850pp*** (Exercises)
+   
+   Planarity
+   -----------
+   - **Planar Graphs: Theory and Algorithms** by T. Nishizeki  (Author), N. Chiba (Author) | 1988 | Dover Books on Mathematics 220pp*** (No exercises)
    
    Perfect Graphs
    --------------

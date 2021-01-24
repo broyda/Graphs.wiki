@@ -13,9 +13,4 @@ Accompanying content: http://www.math.clemson.edu/~macaule/classes/m18_math4120/
 # Topology
 [Introduction to Topology]  
 
-# Graph Theory Extra
-- **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)  
-- **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
-- **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
-
 

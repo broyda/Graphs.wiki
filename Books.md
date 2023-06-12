@@ -13,7 +13,7 @@
    Coloring
    ----------
    - **Chromatic Graph Theory** (Chartrand) 430pp [$90] (Exercises)
-   - **Graph Colorings** (Marek Kubale) AMS 190pp*** (No exercises)
+   - **Graph Colorings** (Marek Kubale) AMS 190pp** (No exercises)
    - **Topics in Chromatic Graph Theory** by Lowell W. Beineke (Editor),‎ Robin J. Wilson (Editor) 350pp [$70] (No exercises)
    - **A Guide to Graph Colouring Algorithms and Applications** (Lewis) Springer 240pp [$65] (No Exercises) 
   
@@ -40,8 +40,8 @@
    - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)  
    - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
    - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
-   - **J.A. McHugh, Algorithmic Graph Theory, Prentice-Hall, 1990  
-   - **K. Erciyes: Guide to Graph Algorithms (Sequential, Parallel and Discributed). Springer, 2018  
+   - **J.A. McHugh, Algorithmic Graph Theory** Prentice-Hall, 1990  
+   - **K. Erciyes: Guide to Graph Algorithms (Sequential, Parallel and Discributed)** Springer, 2018  
 
 
    

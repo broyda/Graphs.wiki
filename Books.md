@@ -40,6 +40,8 @@
    - **Algorithms on Trees and Graphs** | Gabriel Valiente | Springer 395pp (No exercises)  
    - **Graphs, Networks and Algorithms** by Dieter Jungnickel 550pp (Excercies)
    - **Graphs, Algorithms, and Optimization** by William Kocay  (Author), Donald L. Kreher (Author) 550pp
+   - **J.A. McHugh, Algorithmic Graph Theory, Prentice-Hall, 1990  
+   - **K. Erciyes: Guide to Graph Algorithms (Sequential, Parallel and Discributed). Springer, 2018  
 
 
    
